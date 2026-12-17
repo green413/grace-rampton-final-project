@@ -1,0 +1,45 @@
+body {
+    background-color: #f4f1e8;
+    color: #24352b;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+}
+
+div {
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 800px;
+}
+
+h1,
+h2 {
+    color: #7b2028;
+    font-family: Georgia, serif;
+}
+
+a {
+    color: #245c46;
+    margin-right: 16px;
+}
+
+img,
+iframe {
+    display: block;
+    max-width: 100%;
+    width: 100%;
+}
+
+img {
+    height: auto;
+    margin-top: 16px;
+}
+
+iframe {
+    aspect-ratio: 16 / 9;
+    border: 0;
+}
+
+.tableauPlaceholder {
+    max-width: 100%;
+}
